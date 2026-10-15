@@ -1,0 +1,29 @@
+[tedious-plus](../wiki/Home) / [AsyncRowIterator](../wiki/AsyncRowIterator) / AsyncRowIteratorOptions
+
+# Interface: AsyncRowIteratorOptions
+
+Defined in: [AsyncRowIterator.ts:17](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L17)
+
+Options for the [AsyncRowIterator](../wiki/AsyncRowIterator.Class.AsyncRowIterator) constructor.
+
+## Properties
+
+### fifoSize
+
+```ts
+fifoSize: number;
+```
+
+Defined in: [AsyncRowIterator.ts:28](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L28)
+
+The target size for the internal row buffer FIFO.
+
+Rows received from the server are stored in this FIFO until they are delivered by the iterator.
+When the FIFO reaches this size, the request is paused. It is resumed when the number of buffered
+rows has dropped to half of this size.
+
+#### Default Value
+
+```ts
+1024
+```
