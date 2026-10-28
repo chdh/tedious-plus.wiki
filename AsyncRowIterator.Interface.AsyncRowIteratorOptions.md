@@ -1,20 +1,26 @@
 [tedious-plus](../wiki/Home) / [AsyncRowIterator](../wiki/AsyncRowIterator) / AsyncRowIteratorOptions
 
-# Interface: AsyncRowIteratorOptions
+# Interface: AsyncRowIteratorOptions\<RT\>
 
-Defined in: [AsyncRowIterator.ts:17](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L17)
+Defined in: [AsyncRowIterator.ts:17](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L17)
 
 Options for the [AsyncRowIterator](../wiki/AsyncRowIterator.Class.AsyncRowIterator) constructor.
 
+## Type Parameters
+
+### RT
+
+`RT` *extends* [`RowType`](../wiki/TediousUtils.TypeAlias.RowType) = [`RowType`](../wiki/TediousUtils.TypeAlias.RowType)
+
 ## Properties
 
-### fifoSize
+### fifoSize?
 
 ```ts
-fifoSize: number;
+fifoSize?: number;
 ```
 
-Defined in: [AsyncRowIterator.ts:28](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L28)
+Defined in: [AsyncRowIterator.ts:28](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L28)
 
 The target size for the internal row buffer FIFO.
 
@@ -26,4 +32,22 @@ rows has dropped to half of this size.
 
 ```ts
 1024
+```
+
+***
+
+### rowType?
+
+```ts
+rowType?: RT;
+```
+
+Defined in: [AsyncRowIterator.ts:35](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L35)
+
+The format of the rows delivered by the iterator.
+
+#### Default Value
+
+```ts
+"ObjectRow"
 ```

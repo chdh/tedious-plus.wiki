@@ -1,8 +1,8 @@
 [tedious-plus](../wiki/Home) / [AsyncRowIterator](../wiki/AsyncRowIterator) / AsyncRowIterator
 
-# Class: AsyncRowIterator
+# Class: AsyncRowIterator\<RT\>
 
-Defined in: [AsyncRowIterator.ts:68](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L68)
+Defined in: [AsyncRowIterator.ts:76](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L76)
 
 An async iterator for the result rows of a Tedious `Request`.
 
@@ -25,7 +25,8 @@ Tedious makes it optional.
 
 Behavior:
 
-- Each row is delivered as an array of column values (see [RowValues](../wiki/TediousUtils.TypeAlias.RowValues)).
+- By default, each row is delivered as an object (`ObjectRow`). Other row formats can be
+  selected with the option [AsyncRowIteratorOptions.rowType](../wiki/AsyncRowIterator.Interface.AsyncRowIteratorOptions#rowtype).
 - Only the first result set of the request is processed. Additional result sets are ignored.
 - The rows received from the server are buffered in an internal FIFO. When the FIFO is full, the
   request is paused until enough rows have been consumed (see [AsyncRowIteratorOptions.fifoSize](../wiki/AsyncRowIterator.Interface.AsyncRowIteratorOptions#fifosize)).
@@ -41,15 +42,25 @@ Requirements:
 The connection options `useColumnNames`, `rowCollectionOnDone` and `rowCollectionOnRequestCompletion`
 must not be set. Otherwise the iteration fails with an error.
 
+## Type Parameters
+
+### RT
+
+`RT` *extends* [`RowType`](../wiki/TediousUtils.TypeAlias.RowType) = `"ObjectRow"`
+
+## Implements
+
+- `AsyncDisposable`
+
 ## Constructors
 
 ### Constructor
 
 ```ts
-new AsyncRowIterator(request, options?): AsyncRowIterator;
+new AsyncRowIterator<RT>(request, options?): AsyncRowIterator<RT>;
 ```
 
-Defined in: [AsyncRowIterator.ts:82](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L82)
+Defined in: [AsyncRowIterator.ts:91](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L91)
 
 Creates a row iterator for a Tedious request.
 
@@ -63,13 +74,13 @@ The Tedious request whose result rows are to be iterated.
 
 ##### options?
 
-`Partial`\<[`AsyncRowIteratorOptions`](../wiki/AsyncRowIterator.Interface.AsyncRowIteratorOptions)\>
+[`AsyncRowIteratorOptions`](../wiki/AsyncRowIterator.Interface.AsyncRowIteratorOptions)\<`RT`\>
 
-Optional settings for the iterator.
+Optional settings for the iterator, e.g. the row type.
 
 #### Returns
 
-`AsyncRowIterator`
+`AsyncRowIterator`\<`RT`\>
 
 ## Accessors
 
@@ -81,7 +92,7 @@ Optional settings for the iterator.
 get fifoRowCount(): number;
 ```
 
-Defined in: [AsyncRowIterator.ts:97](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L97)
+Defined in: [AsyncRowIterator.ts:109](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L109)
 
 Returns the number of rows that have been received from the server, but not yet delivered by the
 iterator. These rows are stored in the internal FIFO row buffer.
@@ -97,12 +108,12 @@ iterator. These rows are stored in the internal FIFO row buffer.
 #### Get Signature
 
 ```ts
-get metadata(): RowMetadata;
+get metadata(): Tedious_ArrayRowMetadata;
 ```
 
-Defined in: [AsyncRowIterator.ts:108](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L108)
+Defined in: [AsyncRowIterator.ts:120](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L120)
 
-Returns the column metadata of the first result set.
+Returns the row metadata of the first result set.
 
 The metadata is guaranteed to be available when the first row is delivered.
 
@@ -113,7 +124,30 @@ Error
 
 ##### Returns
 
-[`RowMetadata`](../wiki/TediousUtils.TypeAlias.RowMetadata)
+`Tedious_ArrayRowMetadata`
+
+***
+
+### objectRowMetadata
+
+#### Get Signature
+
+```ts
+get objectRowMetadata(): ObjectRowMetadata;
+```
+
+Defined in: [AsyncRowIterator.ts:131](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L131)
+
+Returns the row metadata of the first result set as an object with one property per column.
+
+##### Throws
+
+Error
+   If the metadata has not yet been received.
+
+##### Returns
+
+[`ObjectRowMetadata`](../wiki/TediousUtils.TypeAlias.ObjectRowMetadata)
 
 ***
 
@@ -125,7 +159,7 @@ Error
 get rowCount(): number;
 ```
 
-Defined in: [AsyncRowIterator.ts:90](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L90)
+Defined in: [AsyncRowIterator.ts:102](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L102)
 
 Returns the number of rows that have been delivered by the iterator so far.
 
@@ -138,10 +172,10 @@ Returns the number of rows that have been delivered by the iterator so far.
 ### \[asyncDispose\]()
 
 ```ts
-asyncDispose: Promise<void>;
+[asyncDispose](): Promise<void>;
 ```
 
-Defined in: [AsyncRowIterator.ts:151](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L151)
+Defined in: [AsyncRowIterator.ts:169](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L169)
 
 Terminates the iteration. This method is called implicitly at the end of the scope of an
 `await using` declaration.
@@ -149,10 +183,6 @@ Terminates the iteration. This method is called implicitly at the end of the sco
 If the request is still active, it is canceled. The returned promise is resolved when the request
 has completed, so that the connection can be used for the next request immediately afterwards.
 This has the same effect as exiting a `for await` loop early.
-
-A request that has not yet been executed is left untouched.
-If a canceled request does not complete within a safety timeout, the returned promise is resolved
-anyway. The connection then remains in a non-ready state and the next request on it fails.
 
 Usage:
 ```js
@@ -165,15 +195,19 @@ const metadata = await iterator.getMetadata();
 
 `Promise`\<`void`\>
 
+#### Implementation of
+
+`AsyncDisposable.[asyncDispose]`
+
 ***
 
 ### \[asyncIterator\]()
 
 ```ts
-asyncIterator: AsyncIterator<RowValues>;
+[asyncIterator](): AsyncIterator<Row<RT>>;
 ```
 
-Defined in: [AsyncRowIterator.ts:129](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L129)
+Defined in: [AsyncRowIterator.ts:151](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L151)
 
 Returns the `AsyncIterator` for the rows. This method is called implicitly by a `for await` loop.
 
@@ -181,19 +215,19 @@ The same iterator object is returned on each call.
 
 #### Returns
 
-`AsyncIterator`\<[`RowValues`](../wiki/TediousUtils.TypeAlias.RowValues)\>
+`AsyncIterator`\<[`Row`](../wiki/TediousUtils.TypeAlias.Row)\<`RT`\>\>
 
 ***
 
 ### getMetadata()
 
 ```ts
-getMetadata(): Promise<RowMetadata>;
+getMetadata(): Promise<Tedious_ArrayRowMetadata>;
 ```
 
-Defined in: [AsyncRowIterator.ts:121](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/AsyncRowIterator.ts#L121)
+Defined in: [AsyncRowIterator.ts:143](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/AsyncRowIterator.ts#L143)
 
-Returns a promise for the column metadata of the first result set.
+Returns a promise for the row metadata of the first result set.
 
 The returned promise is resolved as soon as the metadata has been received, which is before
 the first row is delivered. It is rejected if the request completes without producing a
@@ -202,4 +236,4 @@ set, or because the iteration has been terminated early.
 
 #### Returns
 
-`Promise`\<[`RowMetadata`](../wiki/TediousUtils.TypeAlias.RowMetadata)\>
+`Promise`\<`Tedious_ArrayRowMetadata`\>

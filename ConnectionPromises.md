@@ -4,12 +4,6 @@
 
 Promisified wrappers for the methods of the Tedious `Connection` class.
 
-## Interfaces
-
-| Interface | Description |
-| ------ | ------ |
-| [RequestResult](../wiki/ConnectionPromises.Interface.RequestResult) | The result from executing an SQL request. |
-
 ## Functions
 
 | Function | Description |

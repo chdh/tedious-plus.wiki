@@ -6,7 +6,7 @@
 function close(connection): Promise<void>;
 ```
 
-Defined in: [ConnectionPromises.ts:221](https://github.com/chdh/tedious-plus/blob/66843df1015dba4706d93f0d43653735beb81f47/src/ConnectionPromises.ts#L221)
+Defined in: [ConnectionPromises.ts:210](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/ConnectionPromises.ts#L210)
 
 Closes a connection.
 
