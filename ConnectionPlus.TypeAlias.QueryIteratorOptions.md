@@ -6,7 +6,7 @@
 type QueryIteratorOptions<RT> = QueryOptions<RT> & AsyncRowIteratorOptions<RT>;
 ```
 
-Defined in: [ConnectionPlus.ts:59](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/ConnectionPlus.ts#L59)
+Defined in: [ConnectionPlus.ts:60](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L60)
 
 Options for [ConnectionPlus.queryIterator](../wiki/ConnectionPlus.Class.ConnectionPlus#queryiterator).
 
@@ -14,4 +14,4 @@ Options for [ConnectionPlus.queryIterator](../wiki/ConnectionPlus.Class.Connecti
 
 ### RT
 
-`RT` *extends* [`RowType`](../wiki/TediousUtils.TypeAlias.RowType) = [`RowType`](../wiki/TediousUtils.TypeAlias.RowType)
+`RT` *extends* [`RowType`](../wiki/utils.TediousUtils.TypeAlias.RowType) = [`RowType`](../wiki/utils.TediousUtils.TypeAlias.RowType)

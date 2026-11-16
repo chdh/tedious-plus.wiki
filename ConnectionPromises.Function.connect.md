@@ -6,7 +6,7 @@
 function connect(connection): Promise<void>;
 ```
 
-Defined in: [ConnectionPromises.ts:181](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/ConnectionPromises.ts#L181)
+Defined in: [ConnectionPromises.ts:181](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPromises.ts#L181)
 
 Opens a connection to the database server.
 

@@ -8,7 +8,7 @@
 function execSql(connection, request): Promise<RequestResult<"ObjectRow">>;
 ```
 
-Defined in: [ConnectionPromises.ts:236](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/ConnectionPromises.ts#L236)
+Defined in: [ConnectionPromises.ts:236](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPromises.ts#L236)
 
 Executes an SQL query and returns the result.
 
@@ -39,7 +39,7 @@ The Tedious request to be executed.
 
 ### Returns
 
-`Promise`\<[`RequestResult`](../wiki/TediousUtils.Interface.RequestResult)\<`"ObjectRow"`\>\>
+`Promise`\<[`RequestResult`](../wiki/utils.TediousUtils.Interface.RequestResult)\<`"ObjectRow"`\>\>
 
 A promise for the result of the request. The promise is rejected when the request fails.
 
@@ -53,7 +53,7 @@ function execSql<RT>(
 ): Promise<RequestResult<RT>>;
 ```
 
-Defined in: [ConnectionPromises.ts:237](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/ConnectionPromises.ts#L237)
+Defined in: [ConnectionPromises.ts:237](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPromises.ts#L237)
 
 Executes an SQL query and returns the result.
 
@@ -72,7 +72,7 @@ console.log(result.rows);
 
 #### RT
 
-`RT` *extends* [`RowType`](../wiki/TediousUtils.TypeAlias.RowType)
+`RT` *extends* [`RowType`](../wiki/utils.TediousUtils.TypeAlias.RowType)
 
 ### Parameters
 
@@ -94,6 +94,6 @@ The Tedious request to be executed.
 
 ### Returns
 
-`Promise`\<[`RequestResult`](../wiki/TediousUtils.Interface.RequestResult)\<`RT`\>\>
+`Promise`\<[`RequestResult`](../wiki/utils.TediousUtils.Interface.RequestResult)\<`RT`\>\>
 
 A promise for the result of the request. The promise is rejected when the request fails.

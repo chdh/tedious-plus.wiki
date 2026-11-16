@@ -12,7 +12,7 @@ function execSqlIterator(
 ): AsyncRowIterator<"ObjectRow">;
 ```
 
-Defined in: [ConnectionPromises.ts:271](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/ConnectionPromises.ts#L271)
+Defined in: [ConnectionPromises.ts:271](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPromises.ts#L271)
 
 Executes an SQL query and returns an `AsyncRowIterator` to process the result set.
 
@@ -67,7 +67,7 @@ function execSqlIterator<RT>(
 ): AsyncRowIterator<RT>;
 ```
 
-Defined in: [ConnectionPromises.ts:272](https://github.com/chdh/tedious-plus/blob/78b71b57d8a08137e0b312dc0c28f57329205fc5/src/ConnectionPromises.ts#L272)
+Defined in: [ConnectionPromises.ts:272](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPromises.ts#L272)
 
 Executes an SQL query and returns an `AsyncRowIterator` to process the result set.
 
@@ -89,7 +89,7 @@ for await (const row of iterator) {
 
 #### RT
 
-`RT` *extends* [`RowType`](../wiki/TediousUtils.TypeAlias.RowType)
+`RT` *extends* [`RowType`](../wiki/utils.TediousUtils.TypeAlias.RowType)
 
 ### Parameters
 
