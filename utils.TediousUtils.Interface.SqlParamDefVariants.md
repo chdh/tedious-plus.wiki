@@ -2,7 +2,7 @@
 
 # Interface: SqlParamDefVariants
 
-Defined in: [utils/TediousUtils.ts:348](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L348)
+Defined in: [utils/TediousUtils.ts:348](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L348)
 
 This structure provides variants for specifying SQL parameters.
 
@@ -18,7 +18,7 @@ In the SQL code, the parameters are referenced with an `@` prefix, e.g. `@p1`.
 paramDefArray?: SqlParamDef[];
 ```
 
-Defined in: [utils/TediousUtils.ts:394](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L394)
+Defined in: [utils/TediousUtils.ts:394](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L394)
 
 This variant is used to specify full parameter definitions as an array.
 
@@ -38,7 +38,7 @@ Example:
 paramDefs?: Record<string, SqlParamValueAndDataType>;
 ```
 
-Defined in: [utils/TediousUtils.ts:381](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L381)
+Defined in: [utils/TediousUtils.ts:381](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L381)
 
 This variant is used to specify full parameter definitions as an object.
 
@@ -58,7 +58,7 @@ Example:
 params?: Record<string, unknown>;
 ```
 
-Defined in: [utils/TediousUtils.ts:357](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L357)
+Defined in: [utils/TediousUtils.ts:357](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L357)
 
 This variant is used to specify parameter names and values.
 
@@ -74,7 +74,7 @@ The data types are derived from the values (see [deriveParamDataTypeFromValue](.
 paramValues?: unknown[];
 ```
 
-Defined in: [utils/TediousUtils.ts:368](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L368)
+Defined in: [utils/TediousUtils.ts:368](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L368)
 
 This variant is used to specify only the parameter values.
 

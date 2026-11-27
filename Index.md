@@ -32,19 +32,25 @@ Re-exports [AsyncRowIteratorOptions](../wiki/AsyncRowIterator.Interface.AsyncRow
 
 ### BasicRequestOptions
 
-Re-exports [BasicRequestOptions](../wiki/ConnectionPlus.Interface.BasicRequestOptions)
+Re-exports [BasicRequestOptions](../wiki/Connection.Interface.BasicRequestOptions)
+
+***
+
+### CatalogConnExt
+
+Re-exports [CatalogConnExt](../wiki/connExt.Catalog.Class.CatalogConnExt)
 
 ***
 
 ### CommonRequestOptions
 
-Re-exports [CommonRequestOptions](../wiki/ConnectionPlus.TypeAlias.CommonRequestOptions)
+Re-exports [CommonRequestOptions](../wiki/Connection.TypeAlias.CommonRequestOptions)
 
 ***
 
-### ConnectionPlus
+### Connection
 
-Re-exports [ConnectionPlus](../wiki/ConnectionPlus.Class.ConnectionPlus)
+Re-exports [Connection](../wiki/Connection.Class.Connection)
 
 ***
 
@@ -54,51 +60,69 @@ Re-exports [ConnectionPromises](../wiki/ConnectionPromises)
 
 ***
 
+### DataTransferConnExt
+
+Re-exports [DataTransferConnExt](../wiki/connExt.DataTransfer.Class.DataTransferConnExt)
+
+***
+
 ### ExportColumnsOptions
 
-Re-exports [ExportColumnsOptions](../wiki/export.ExportMain.Interface.ExportColumnsOptions)
+Re-exports [ExportColumnsOptions](../wiki/dataTransfer.ExportMain.Interface.ExportColumnsOptions)
 
 ***
 
 ### ExportFormatOptions
 
-Re-exports [ExportFormatOptions](../wiki/export.ExportMain.TypeAlias.ExportFormatOptions)
+Re-exports [ExportFormatOptions](../wiki/dataTransfer.ExportMain.TypeAlias.ExportFormatOptions)
 
 ***
 
 ### ExportFormatTypeJsonlOptions
 
-Re-exports [ExportFormatTypeJsonlOptions](../wiki/export.ExportMain.Interface.ExportFormatTypeJsonlOptions)
+Re-exports [ExportFormatTypeJsonlOptions](../wiki/dataTransfer.ExportMain.Interface.ExportFormatTypeJsonlOptions)
 
 ***
 
 ### ExportOptions
 
-Re-exports [ExportOptions](../wiki/export.ExportMain.Interface.ExportOptions)
+Re-exports [ExportOptions](../wiki/dataTransfer.ExportMain.Interface.ExportOptions)
 
 ***
 
 ### ExportOutputOptions
 
-Re-exports [ExportOutputOptions](../wiki/export.ExportMain.TypeAlias.ExportOutputOptions)
+Re-exports [ExportOutputOptions](../wiki/dataTransfer.ExportMain.TypeAlias.ExportOutputOptions)
 
 ***
 
 ### ExportOutputTypeFileOptions
 
-Re-exports [ExportOutputTypeFileOptions](../wiki/export.ExportMain.Interface.ExportOutputTypeFileOptions)
+Re-exports [ExportOutputTypeFileOptions](../wiki/dataTransfer.ExportMain.Interface.ExportOutputTypeFileOptions)
 
 ***
 
 ### ExportOutputTypeZipOptions
 
-Re-exports [ExportOutputTypeZipOptions](../wiki/export.ExportMain.Interface.ExportOutputTypeZipOptions)
+Re-exports [ExportOutputTypeZipOptions](../wiki/dataTransfer.ExportMain.Interface.ExportOutputTypeZipOptions)
 
 ***
 
 ### ExportQueryOptions
 
-Re-exports [ExportQueryOptions](../wiki/ConnectionPlus.TypeAlias.ExportQueryOptions)
+Re-exports [ExportQueryOptions](../wiki/connExt.DataTransfer.TypeAlias.ExportQueryOptions)
+
+***
+
+### ExportTableOptions
+
+Re-exports [ExportTableOptions](../wiki/connExt.DataTransfer.TypeAlias.ExportTableOptions)
+
+***
+
+### IndexColumn
+
+Re-exports [IndexColumn](../wiki/connExt.Catalog.Interface.IndexColumn)
 
 ***
 
@@ -140,25 +164,31 @@ Re-exports [ObjectRowMetadata](../wiki/utils.TediousUtils.TypeAlias.ObjectRowMet
 
 ### QueryIteratorOptions
 
-Re-exports [QueryIteratorOptions](../wiki/ConnectionPlus.TypeAlias.QueryIteratorOptions)
+Re-exports [QueryIteratorOptions](../wiki/Connection.TypeAlias.QueryIteratorOptions)
 
 ***
 
 ### QueryOptions
 
-Re-exports [QueryOptions](../wiki/ConnectionPlus.Interface.QueryOptions)
+Re-exports [QueryOptions](../wiki/Connection.Interface.QueryOptions)
 
 ***
 
 ### QueryScalarOptions
 
-Re-exports [QueryScalarOptions](../wiki/ConnectionPlus.Interface.QueryScalarOptions)
+Re-exports [QueryScalarOptions](../wiki/Connection.Interface.QueryScalarOptions)
 
 ***
 
 ### RequestResult
 
 Re-exports [RequestResult](../wiki/utils.TediousUtils.Interface.RequestResult)
+
+***
+
+### ResolvedTable
+
+Re-exports [ResolvedTable](../wiki/connExt.Catalog.Interface.ResolvedTable)
 
 ***
 
@@ -201,6 +231,12 @@ Re-exports [SqlParamDefVariants](../wiki/utils.TediousUtils.Interface.SqlParamDe
 ### SqlParamValueAndDataType
 
 Re-exports [SqlParamValueAndDataType](../wiki/utils.TediousUtils.Interface.SqlParamValueAndDataType)
+
+***
+
+### TableRef
+
+Re-exports [TableRef](../wiki/connExt.Catalog.TypeAlias.TableRef)
 
 ***
 

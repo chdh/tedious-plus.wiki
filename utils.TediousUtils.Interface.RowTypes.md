@@ -2,7 +2,7 @@
 
 # Interface: RowTypes
 
-Defined in: [utils/TediousUtils.ts:112](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L112)
+Defined in: [utils/TediousUtils.ts:112](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L112)
 
 Maps the row type names (see [RowType](../wiki/utils.TediousUtils.TypeAlias.RowType)) to the corresponding row types.
 
@@ -18,7 +18,7 @@ Maps the row type names (see [RowType](../wiki/utils.TediousUtils.TypeAlias.RowT
 ArrayRow: ArrayRow;
 ```
 
-Defined in: [utils/TediousUtils.ts:114](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L114)
+Defined in: [utils/TediousUtils.ts:114](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L114)
 
 #### Overrides
 
@@ -32,7 +32,7 @@ Defined in: [utils/TediousUtils.ts:114](https://github.com/chdh/tedious-plus/blo
 MapRow: MapRow;
 ```
 
-Defined in: [utils/TediousUtils.ts:115](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L115)
+Defined in: [utils/TediousUtils.ts:115](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L115)
 
 #### Overrides
 
@@ -46,7 +46,7 @@ Defined in: [utils/TediousUtils.ts:115](https://github.com/chdh/tedious-plus/blo
 ObjectRow: ObjectRow;
 ```
 
-Defined in: [utils/TediousUtils.ts:113](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L113)
+Defined in: [utils/TediousUtils.ts:113](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L113)
 
 #### Overrides
 
@@ -60,7 +60,7 @@ Defined in: [utils/TediousUtils.ts:113](https://github.com/chdh/tedious-plus/blo
 TediousArrayRow: Tedious_ArrayRow;
 ```
 
-Defined in: [utils/TediousUtils.ts:116](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L116)
+Defined in: [utils/TediousUtils.ts:116](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L116)
 
 #### Overrides
 
@@ -74,7 +74,7 @@ Defined in: [utils/TediousUtils.ts:116](https://github.com/chdh/tedious-plus/blo
 TediousObjectRow: TediousObjectRow;
 ```
 
-Defined in: [utils/TediousUtils.ts:117](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L117)
+Defined in: [utils/TediousUtils.ts:117](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L117)
 
 #### Overrides
 

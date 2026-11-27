@@ -6,7 +6,7 @@
 function convertArrayRowToObjectRow(arrayRow, metadata): ObjectRow;
 ```
 
-Defined in: [utils/TediousUtils.ts:161](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L161)
+Defined in: [utils/TediousUtils.ts:161](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L161)
 
 Converts an `ArrayRow` into an `ObjectRow`.
 

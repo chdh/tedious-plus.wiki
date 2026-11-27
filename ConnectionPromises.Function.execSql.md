@@ -5,10 +5,10 @@
 ## Call Signature
 
 ```ts
-function execSql(connection, request): Promise<RequestResult<"ObjectRow">>;
+function execSql(tediousConnection, request): Promise<RequestResult<"ObjectRow">>;
 ```
 
-Defined in: [ConnectionPromises.ts:236](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPromises.ts#L236)
+Defined in: [ConnectionPromises.ts:236](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/ConnectionPromises.ts#L236)
 
 Executes an SQL query and returns the result.
 
@@ -25,7 +25,7 @@ console.log(result.rows);
 
 ### Parameters
 
-#### connection
+#### tediousConnection
 
 `Connection`
 
@@ -47,13 +47,13 @@ A promise for the result of the request. The promise is rejected when the reques
 
 ```ts
 function execSql<RT>(
-   connection, 
+   tediousConnection, 
    request, 
    rowType
 ): Promise<RequestResult<RT>>;
 ```
 
-Defined in: [ConnectionPromises.ts:237](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPromises.ts#L237)
+Defined in: [ConnectionPromises.ts:237](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/ConnectionPromises.ts#L237)
 
 Executes an SQL query and returns the result.
 
@@ -76,7 +76,7 @@ console.log(result.rows);
 
 ### Parameters
 
-#### connection
+#### tediousConnection
 
 `Connection`
 

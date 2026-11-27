@@ -23,7 +23,7 @@ Types and utility functions for result set rows, metadata, value data types and 
 | [ArrayRow](../wiki/utils.TediousUtils.TypeAlias.ArrayRow) | A result set row as an array of column values. |
 | [ArrayRowMetadata](../wiki/utils.TediousUtils.TypeAlias.ArrayRowMetadata) | The metadata of a result set row, with one array entry per column. |
 | [JsValue](../wiki/utils.TediousUtils.TypeAlias.JsValue) | The TypeScript type for a data type name, e.g. `JsValue<"string\|null">` is `string \| null`. |
-| [JsValueDataType](../wiki/utils.TediousUtils.TypeAlias.JsValueDataType) | The name of a JavaScript value data type. Used for the `dataType` option of `ConnectionPlus.queryScalar()`. |
+| [JsValueDataType](../wiki/utils.TediousUtils.TypeAlias.JsValueDataType) | The name of a JavaScript value data type. Used for the `dataType` option of `Connection.queryScalar()`. |
 | [MapRow](../wiki/utils.TediousUtils.TypeAlias.MapRow) | A result set row as a `Map` from column names to column values. |
 | [ObjectRow](../wiki/utils.TediousUtils.TypeAlias.ObjectRow) | A result set row as an object structure. |
 | [ObjectRowMetadata](../wiki/utils.TediousUtils.TypeAlias.ObjectRowMetadata) | The metadata of a result set row, with one object property per column. |

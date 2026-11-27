@@ -1,11 +1,16 @@
 ## API
 
 - [AsyncRowIterator](../wiki/AsyncRowIterator)
-- [ConnectionPlus](../wiki/ConnectionPlus)
+- [Connection](../wiki/Connection)
 - [ConnectionPromises](../wiki/ConnectionPromises)
-### export
+### connExt
 
-- [ExportMain](../wiki/export.ExportMain)
+- [Catalog](../wiki/connExt.Catalog)
+- [DataTransfer](../wiki/connExt.DataTransfer)
+
+### dataTransfer
+
+- [ExportMain](../wiki/dataTransfer.ExportMain)
 
 - [Index](../wiki/Index)
 ### utils

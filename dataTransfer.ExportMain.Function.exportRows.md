@@ -1,4 +1,4 @@
-[tedious-plus](../wiki/Home) / [export/ExportMain](../wiki/export.ExportMain) / exportRows
+[tedious-plus](../wiki/Home) / [dataTransfer/ExportMain](../wiki/dataTransfer.ExportMain) / exportRows
 
 # Function: exportRows()
 
@@ -10,11 +10,11 @@ function exportRows(
 ): Promise<number>;
 ```
 
-Defined in: [export/ExportMain.ts:242](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/export/ExportMain.ts#L242)
+Defined in: [dataTransfer/ExportMain.ts:242](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L242)
 
 Exports rows of tabular data, e.g. the result rows of a query, into a file.
 
-This is the function used by `ConnectionPlus.exportQuery()`. It can be used directly to export rows
+This is the function used by `DataTransferConnExt.exportQuery()`. It can be used directly to export rows
 from another source. When the export fails, the state of the output file is undefined.
 
 ## Parameters
@@ -33,7 +33,7 @@ The metadata of the columns.
 
 ### options
 
-[`ExportOptions`](../wiki/export.ExportMain.Interface.ExportOptions)
+[`ExportOptions`](../wiki/dataTransfer.ExportMain.Interface.ExportOptions)
 
 The output file and optional settings for the columns and the format.
 

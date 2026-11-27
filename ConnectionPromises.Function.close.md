@@ -3,10 +3,10 @@
 # Function: close()
 
 ```ts
-function close(connection): Promise<void>;
+function close(tediousConnection): Promise<void>;
 ```
 
-Defined in: [ConnectionPromises.ts:210](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPromises.ts#L210)
+Defined in: [ConnectionPromises.ts:210](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/ConnectionPromises.ts#L210)
 
 Closes a connection.
 
@@ -18,7 +18,7 @@ has failed before.
 
 ## Parameters
 
-### connection
+### tediousConnection
 
 `Connection`
 

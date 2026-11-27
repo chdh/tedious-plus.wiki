@@ -1,8 +1,8 @@
-[tedious-plus](../wiki/Home) / [ConnectionPlus](../wiki/ConnectionPlus) / ConnectionPlus
+[tedious-plus](../wiki/Home) / [Connection](../wiki/Connection) / Connection
 
-# Class: ConnectionPlus
+# Class: Connection
 
-Defined in: [ConnectionPlus.ts:79](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L79)
+Defined in: [Connection.ts:75](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L75)
 
 A wrapper class for the Tedious `Connection` class.
 
@@ -10,7 +10,7 @@ This class provides promisified methods and conveniences to work with a database
 
 Usage:
 ```js
-await using conn = new ConnectionPlus(config);
+await using conn = new Connection(config);
 await conn.open();
 const rows = await conn.queryRows("select name from sys.databases");
 ```
@@ -24,12 +24,12 @@ const rows = await conn.queryRows("select name from sys.databases");
 ### Constructor
 
 ```ts
-new ConnectionPlus(configOrConnection): ConnectionPlus;
+new Connection(configOrConnection): Connection;
 ```
 
-Defined in: [ConnectionPlus.ts:90](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L90)
+Defined in: [Connection.ts:88](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L88)
 
-Creates a `ConnectionPlus` object. The connection is not yet opened.
+Creates a `Connection` object. The connection is not yet opened.
 
 #### Parameters
 
@@ -42,25 +42,63 @@ A Tedious connection configuration, from which a new Tedious `Connection` is cre
 
 #### Returns
 
-`ConnectionPlus`
+`Connection`
 
 ## Accessors
 
-### connection
+### catalog
 
 #### Get Signature
 
 ```ts
-get connection(): Connection;
+get catalog(): CatalogConnExt;
 ```
 
-Defined in: [ConnectionPlus.ts:99](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L99)
+Defined in: [Connection.ts:98](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L98)
+
+Catalog functions, e.g. for resolving table names and querying primary keys.
+See [CatalogConnExt](../wiki/connExt.Catalog.Class.CatalogConnExt).
+
+##### Returns
+
+[`CatalogConnExt`](../wiki/connExt.Catalog.Class.CatalogConnExt)
+
+***
+
+### tediousConnection
+
+#### Get Signature
+
+```ts
+get tediousConnection(): Connection;
+```
+
+Defined in: [Connection.ts:113](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L113)
 
 The underlying Tedious `Connection` object.
 
 ##### Returns
 
 `Connection`
+
+***
+
+### transfer
+
+#### Get Signature
+
+```ts
+get transfer(): DataTransferConnExt;
+```
+
+Defined in: [Connection.ts:106](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L106)
+
+Data transfer functions, e.g. for exporting query results and tables.
+See [DataTransferConnExt](../wiki/connExt.DataTransfer.Class.DataTransferConnExt).
+
+##### Returns
+
+[`DataTransferConnExt`](../wiki/connExt.DataTransfer.Class.DataTransferConnExt)
 
 ## Methods
 
@@ -70,7 +108,7 @@ The underlying Tedious `Connection` object.
 [asyncDispose](): Promise<void>;
 ```
 
-Defined in: [ConnectionPlus.ts:126](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L126)
+Defined in: [Connection.ts:140](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L140)
 
 Closes the connection. Called implicitly at the end of the scope of an `await using` declaration.
 
@@ -90,7 +128,7 @@ Closes the connection. Called implicitly at the end of the scope of an `await us
 close(): Promise<void>;
 ```
 
-Defined in: [ConnectionPlus.ts:120](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L120)
+Defined in: [Connection.ts:134](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L134)
 
 Closes the connection.
 
@@ -109,7 +147,7 @@ A promise that is resolved when the connection has ended. The promise is always 
 execSql(sql, options?): Promise<number>;
 ```
 
-Defined in: [ConnectionPlus.ts:153](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L153)
+Defined in: [Connection.ts:167](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L167)
 
 Executes SQL code that does not return a result set, e.g. `insert`, `update` or DDL statements.
 
@@ -135,7 +173,7 @@ The SQL code to be executed.
 
 ##### options?
 
-[`CommonRequestOptions`](../wiki/ConnectionPlus.TypeAlias.CommonRequestOptions)
+[`CommonRequestOptions`](../wiki/Connection.TypeAlias.CommonRequestOptions)
 
 Optional request options and SQL parameters.
 
@@ -147,59 +185,13 @@ A promise for the number of rows affected. The promise is rejected when the exec
 
 ***
 
-### exportQuery()
-
-```ts
-exportQuery(sql, options): Promise<number>;
-```
-
-Defined in: [ConnectionPlus.ts:312](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L312)
-
-Executes an SQL query and exports the rows of the result set into a file or into an entry of a ZIP archive.
-
-The rows are written as they arrive from the server, so large result sets can be exported without
-buffering them in memory. The output format is JSON Lines (JSONL), with one line per row
-(see [ExportMain.ExportFormatTypeJsonlOptions](../wiki/export.ExportMain.Interface.ExportFormatTypeJsonlOptions)).
-
-Usage:
-```js
-await conn.exportQuery("select * from t1", {output: {type: "file", path: "t1.jsonl"}});
-await conn.exportQuery("select * from t2", {output: {type: "zip", zipPath: "export.zip", entryName: "t2.jsonl", ifExists: "addEntry"}});
-```
-
-The Tedious connection option `useUTC` must not be set to `false`.
-
-When the export fails, the state of the output file is undefined. It may be incomplete or invalid.
-
-#### Parameters
-
-##### sql
-
-`string`
-
-The SQL query to be executed.
-
-##### options
-
-[`ExportQueryOptions`](../wiki/ConnectionPlus.TypeAlias.ExportQueryOptions)
-
-The output file, optional settings for the columns and the format, request options and SQL parameters.
-
-#### Returns
-
-`Promise`\<`number`\>
-
-A promise for the number of rows exported. The promise is rejected when the query or the export fails.
-
-***
-
 ### open()
 
 ```ts
 open(): Promise<void>;
 ```
 
-Defined in: [ConnectionPlus.ts:110](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L110)
+Defined in: [Connection.ts:124](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L124)
 
 Opens the connection to the database server.
 
@@ -221,11 +213,11 @@ A promise that is resolved when the connection has been established and the logi
 query(sql, options?): Promise<RequestResult<"ObjectRow">>;
 ```
 
-Defined in: [ConnectionPlus.ts:181](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L181)
+Defined in: [Connection.ts:195](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L195)
 
 Executes an SQL query and returns the rows of the result set, together with the row count and the metadata.
 
-All rows are buffered in memory. Use [ConnectionPlus.queryIterator](../wiki/#queryiterator) to process large result sets.
+All rows are buffered in memory. Use [Connection.queryIterator](../wiki/#queryiterator) to process large result sets.
 
 Usage:
 ```js
@@ -243,7 +235,7 @@ The SQL query to be executed.
 
 ###### options?
 
-[`QueryOptions`](../wiki/ConnectionPlus.Interface.QueryOptions)\<`"ObjectRow"`\>
+[`QueryOptions`](../wiki/Connection.Interface.QueryOptions)\<`"ObjectRow"`\>
 
 Optional request options, SQL parameters and the row type.
 
@@ -259,11 +251,11 @@ A promise for the result of the query. The promise is rejected when the executio
 query<RT>(sql, options): Promise<RequestResult<RT>>;
 ```
 
-Defined in: [ConnectionPlus.ts:182](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L182)
+Defined in: [Connection.ts:196](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L196)
 
 Executes an SQL query and returns the rows of the result set, together with the row count and the metadata.
 
-All rows are buffered in memory. Use [ConnectionPlus.queryIterator](../wiki/#queryiterator) to process large result sets.
+All rows are buffered in memory. Use [Connection.queryIterator](../wiki/#queryiterator) to process large result sets.
 
 Usage:
 ```js
@@ -287,7 +279,7 @@ The SQL query to be executed.
 
 ###### options
 
-[`QueryOptions`](../wiki/ConnectionPlus.Interface.QueryOptions)\<`RT`\> & `object`
+[`QueryOptions`](../wiki/Connection.Interface.QueryOptions)\<`RT`\> & `object`
 
 Optional request options, SQL parameters and the row type.
 
@@ -307,7 +299,7 @@ A promise for the result of the query. The promise is rejected when the executio
 queryIterator(sql, options?): AsyncRowIterator<"ObjectRow">;
 ```
 
-Defined in: [ConnectionPlus.ts:280](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L280)
+Defined in: [Connection.ts:294](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L294)
 
 Executes an SQL query and returns an iterator to process the rows as soon as they arrive from the server.
 
@@ -332,7 +324,7 @@ The SQL query to be executed.
 
 ###### options?
 
-[`QueryIteratorOptions`](../wiki/ConnectionPlus.TypeAlias.QueryIteratorOptions)\<`"ObjectRow"`\>
+[`QueryIteratorOptions`](../wiki/Connection.TypeAlias.QueryIteratorOptions)\<`"ObjectRow"`\>
 
 Optional request options, SQL parameters, the row type and settings for the iterator.
 
@@ -348,7 +340,7 @@ An iterator for the rows. When the request fails, the error is thrown within the
 queryIterator<RT>(sql, options): AsyncRowIterator<RT>;
 ```
 
-Defined in: [ConnectionPlus.ts:281](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L281)
+Defined in: [Connection.ts:295](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L295)
 
 Executes an SQL query and returns an iterator to process the rows as soon as they arrive from the server.
 
@@ -379,7 +371,7 @@ The SQL query to be executed.
 
 ###### options
 
-[`QueryOptions`](../wiki/ConnectionPlus.Interface.QueryOptions)\<`RT`\> & [`AsyncRowIteratorOptions`](../wiki/AsyncRowIterator.Interface.AsyncRowIteratorOptions)\<`RT`\> & `object`
+[`QueryOptions`](../wiki/Connection.Interface.QueryOptions)\<`RT`\> & [`AsyncRowIteratorOptions`](../wiki/AsyncRowIterator.Interface.AsyncRowIteratorOptions)\<`RT`\> & `object`
 
 Optional request options, SQL parameters, the row type and settings for the iterator.
 
@@ -399,11 +391,11 @@ An iterator for the rows. When the request fails, the error is thrown within the
 queryRows(sql, options?): Promise<ObjectRow[]>;
 ```
 
-Defined in: [ConnectionPlus.ts:208](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L208)
+Defined in: [Connection.ts:222](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L222)
 
 Executes an SQL query and returns the rows of the result set.
 
-All rows are buffered in memory. Use [ConnectionPlus.queryIterator](../wiki/#queryiterator) to process large result sets.
+All rows are buffered in memory. Use [Connection.queryIterator](../wiki/#queryiterator) to process large result sets.
 
 Usage:
 ```js
@@ -423,7 +415,7 @@ The SQL query to be executed.
 
 ###### options?
 
-[`QueryOptions`](../wiki/ConnectionPlus.Interface.QueryOptions)\<`"ObjectRow"`\>
+[`QueryOptions`](../wiki/Connection.Interface.QueryOptions)\<`"ObjectRow"`\>
 
 Optional request options, SQL parameters and the row type.
 
@@ -439,11 +431,11 @@ A promise for the rows. The promise is rejected when the execution fails.
 queryRows<RT>(sql, options): Promise<Row<RT>[]>;
 ```
 
-Defined in: [ConnectionPlus.ts:209](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L209)
+Defined in: [Connection.ts:223](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L223)
 
 Executes an SQL query and returns the rows of the result set.
 
-All rows are buffered in memory. Use [ConnectionPlus.queryIterator](../wiki/#queryiterator) to process large result sets.
+All rows are buffered in memory. Use [Connection.queryIterator](../wiki/#queryiterator) to process large result sets.
 
 Usage:
 ```js
@@ -469,7 +461,7 @@ The SQL query to be executed.
 
 ###### options
 
-[`QueryOptions`](../wiki/ConnectionPlus.Interface.QueryOptions)\<`RT`\> & `object`
+[`QueryOptions`](../wiki/Connection.Interface.QueryOptions)\<`RT`\> & `object`
 
 Optional request options, SQL parameters and the row type.
 
@@ -489,7 +481,7 @@ A promise for the rows. The promise is rejected when the execution fails.
 queryScalar(sql, options?): Promise<any>;
 ```
 
-Defined in: [ConnectionPlus.ts:235](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L235)
+Defined in: [Connection.ts:249](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L249)
 
 Executes an SQL query and returns a single value, i.e. the first column of the first row of the result set.
 
@@ -513,7 +505,7 @@ The SQL query to be executed.
 
 ###### options?
 
-[`QueryScalarOptions`](../wiki/ConnectionPlus.Interface.QueryScalarOptions)\<`"any"`\>
+[`QueryScalarOptions`](../wiki/Connection.Interface.QueryScalarOptions)\<`"any"`\>
 
 Optional request options, SQL parameters and the expected data type.
 
@@ -530,7 +522,7 @@ A promise for the value. The promise is rejected when the execution fails or whe
 queryScalar<DT>(sql, options): Promise<JsValue<DT>>;
 ```
 
-Defined in: [ConnectionPlus.ts:236](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L236)
+Defined in: [Connection.ts:250](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L250)
 
 Executes an SQL query and returns a single value, i.e. the first column of the first row of the result set.
 
@@ -560,7 +552,7 @@ The SQL query to be executed.
 
 ###### options
 
-[`QueryScalarOptions`](../wiki/ConnectionPlus.Interface.QueryScalarOptions)\<[`JsValueDataType`](../wiki/utils.TediousUtils.TypeAlias.JsValueDataType)\> & `object`
+[`QueryScalarOptions`](../wiki/Connection.Interface.QueryScalarOptions)\<[`JsValueDataType`](../wiki/utils.TediousUtils.TypeAlias.JsValueDataType)\> & `object`
 
 Optional request options, SQL parameters and the expected data type.
 

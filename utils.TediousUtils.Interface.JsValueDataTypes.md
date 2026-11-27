@@ -2,7 +2,7 @@
 
 # Interface: JsValueDataTypes
 
-Defined in: [utils/TediousUtils.ts:235](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L235)
+Defined in: [utils/TediousUtils.ts:235](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L235)
 
 Maps the data type names (see [JsValueDataType](../wiki/utils.TediousUtils.TypeAlias.JsValueDataType)) to the corresponding TypeScript types.
 
@@ -18,7 +18,7 @@ Maps the data type names (see [JsValueDataType](../wiki/utils.TediousUtils.TypeA
 any: any;
 ```
 
-Defined in: [utils/TediousUtils.ts:254](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L254)
+Defined in: [utils/TediousUtils.ts:254](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L254)
 
 #### Overrides
 
@@ -32,7 +32,7 @@ Defined in: [utils/TediousUtils.ts:254](https://github.com/chdh/tedious-plus/blo
 bigint: bigint;
 ```
 
-Defined in: [utils/TediousUtils.ts:240](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L240)
+Defined in: [utils/TediousUtils.ts:240](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L240)
 
 #### Overrides
 
@@ -46,7 +46,7 @@ Defined in: [utils/TediousUtils.ts:240](https://github.com/chdh/tedious-plus/blo
 "bigint|null": bigint | null;
 ```
 
-Defined in: [utils/TediousUtils.ts:249](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L249)
+Defined in: [utils/TediousUtils.ts:249](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L249)
 
 #### Overrides
 
@@ -60,7 +60,7 @@ Record.bigint\|null
 boolean: boolean;
 ```
 
-Defined in: [utils/TediousUtils.ts:239](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L239)
+Defined in: [utils/TediousUtils.ts:239](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L239)
 
 #### Overrides
 
@@ -74,7 +74,7 @@ Defined in: [utils/TediousUtils.ts:239](https://github.com/chdh/tedious-plus/blo
 "boolean|null": boolean | null;
 ```
 
-Defined in: [utils/TediousUtils.ts:248](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L248)
+Defined in: [utils/TediousUtils.ts:248](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L248)
 
 #### Overrides
 
@@ -88,7 +88,7 @@ Record.boolean\|null
 Buffer: Buffer;
 ```
 
-Defined in: [utils/TediousUtils.ts:244](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L244)
+Defined in: [utils/TediousUtils.ts:244](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L244)
 
 #### Overrides
 
@@ -102,7 +102,7 @@ Defined in: [utils/TediousUtils.ts:244](https://github.com/chdh/tedious-plus/blo
 "Buffer|null": Buffer<ArrayBufferLike> | null;
 ```
 
-Defined in: [utils/TediousUtils.ts:252](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L252)
+Defined in: [utils/TediousUtils.ts:252](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L252)
 
 #### Overrides
 
@@ -116,7 +116,7 @@ Record.Buffer\|null
 Date: Date;
 ```
 
-Defined in: [utils/TediousUtils.ts:243](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L243)
+Defined in: [utils/TediousUtils.ts:243](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L243)
 
 #### Overrides
 
@@ -130,7 +130,7 @@ Defined in: [utils/TediousUtils.ts:243](https://github.com/chdh/tedious-plus/blo
 "Date|null": Date | null;
 ```
 
-Defined in: [utils/TediousUtils.ts:251](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L251)
+Defined in: [utils/TediousUtils.ts:251](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L251)
 
 #### Overrides
 
@@ -144,7 +144,7 @@ Record.Date\|null
 number: number;
 ```
 
-Defined in: [utils/TediousUtils.ts:237](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L237)
+Defined in: [utils/TediousUtils.ts:237](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L237)
 
 #### Overrides
 
@@ -158,7 +158,7 @@ Defined in: [utils/TediousUtils.ts:237](https://github.com/chdh/tedious-plus/blo
 "number|null": number | null;
 ```
 
-Defined in: [utils/TediousUtils.ts:246](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L246)
+Defined in: [utils/TediousUtils.ts:246](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L246)
 
 #### Overrides
 
@@ -172,7 +172,7 @@ Record.number\|null
 object: object;
 ```
 
-Defined in: [utils/TediousUtils.ts:241](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L241)
+Defined in: [utils/TediousUtils.ts:241](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L241)
 
 #### Overrides
 
@@ -186,7 +186,7 @@ Defined in: [utils/TediousUtils.ts:241](https://github.com/chdh/tedious-plus/blo
 "object|null": object | null;
 ```
 
-Defined in: [utils/TediousUtils.ts:250](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L250)
+Defined in: [utils/TediousUtils.ts:250](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L250)
 
 #### Overrides
 
@@ -200,7 +200,7 @@ Record.object\|null
 string: string;
 ```
 
-Defined in: [utils/TediousUtils.ts:238](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L238)
+Defined in: [utils/TediousUtils.ts:238](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L238)
 
 #### Overrides
 
@@ -214,7 +214,7 @@ Defined in: [utils/TediousUtils.ts:238](https://github.com/chdh/tedious-plus/blo
 "string|null": string | null;
 ```
 
-Defined in: [utils/TediousUtils.ts:247](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L247)
+Defined in: [utils/TediousUtils.ts:247](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L247)
 
 #### Overrides
 
@@ -228,7 +228,7 @@ Record.string\|null
 unknown: unknown;
 ```
 
-Defined in: [utils/TediousUtils.ts:255](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L255)
+Defined in: [utils/TediousUtils.ts:255](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L255)
 
 #### Overrides
 

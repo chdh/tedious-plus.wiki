@@ -3,10 +3,10 @@
 # Function: connect()
 
 ```ts
-function connect(connection): Promise<void>;
+function connect(tediousConnection): Promise<void>;
 ```
 
-Defined in: [ConnectionPromises.ts:181](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPromises.ts#L181)
+Defined in: [ConnectionPromises.ts:181](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/ConnectionPromises.ts#L181)
 
 Opens a connection to the database server.
 
@@ -19,7 +19,7 @@ Instead, the error is thrown by the next function of this module that is called 
 
 ## Parameters
 
-### connection
+### tediousConnection
 
 `Connection`
 

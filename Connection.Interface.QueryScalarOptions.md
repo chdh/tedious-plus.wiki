@@ -1,22 +1,37 @@
-[tedious-plus](../wiki/Home) / [ConnectionPlus](../wiki/ConnectionPlus) / QueryOptions
+[tedious-plus](../wiki/Home) / [Connection](../wiki/Connection) / QueryScalarOptions
 
-# Interface: QueryOptions\<RT\>
+# Interface: QueryScalarOptions\<DT\>
 
-Defined in: [ConnectionPlus.ts:35](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L35)
+Defined in: [Connection.ts:48](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L48)
 
-Options for [ConnectionPlus.query](../wiki/ConnectionPlus.Class.ConnectionPlus#query) and [ConnectionPlus.queryRows](../wiki/ConnectionPlus.Class.ConnectionPlus#queryrows).
+Options for [Connection.queryScalar](../wiki/Connection.Class.Connection#queryscalar).
 
 ## Extends
 
-- [`CommonRequestOptions`](../wiki/ConnectionPlus.TypeAlias.CommonRequestOptions)
+- [`CommonRequestOptions`](../wiki/Connection.TypeAlias.CommonRequestOptions)
 
 ## Type Parameters
 
-### RT
+### DT
 
-`RT` *extends* [`RowType`](../wiki/utils.TediousUtils.TypeAlias.RowType) = [`RowType`](../wiki/utils.TediousUtils.TypeAlias.RowType)
+`DT` *extends* [`JsValueDataType`](../wiki/utils.TediousUtils.TypeAlias.JsValueDataType) = [`JsValueDataType`](../wiki/utils.TediousUtils.TypeAlias.JsValueDataType)
 
 ## Properties
+
+### dataType?
+
+```ts
+dataType?: DT;
+```
+
+Defined in: [Connection.ts:56](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L56)
+
+The expected data type of the returned value.
+
+The data type is verified at runtime and determines the TypeScript type of the returned value.
+Without this option, the value is returned with the type `any`.
+
+***
 
 ### paramDefArray?
 
@@ -24,7 +39,7 @@ Options for [ConnectionPlus.query](../wiki/ConnectionPlus.Class.ConnectionPlus#q
 paramDefArray?: SqlParamDef[];
 ```
 
-Defined in: [utils/TediousUtils.ts:394](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L394)
+Defined in: [utils/TediousUtils.ts:394](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L394)
 
 This variant is used to specify full parameter definitions as an array.
 
@@ -48,7 +63,7 @@ Example:
 paramDefs?: Record<string, SqlParamValueAndDataType>;
 ```
 
-Defined in: [utils/TediousUtils.ts:381](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L381)
+Defined in: [utils/TediousUtils.ts:381](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L381)
 
 This variant is used to specify full parameter definitions as an object.
 
@@ -72,7 +87,7 @@ Example:
 params?: Record<string, unknown>;
 ```
 
-Defined in: [utils/TediousUtils.ts:357](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L357)
+Defined in: [utils/TediousUtils.ts:357](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L357)
 
 This variant is used to specify parameter names and values.
 
@@ -92,7 +107,7 @@ The data types are derived from the values (see [deriveParamDataTypeFromValue](.
 paramValues?: unknown[];
 ```
 
-Defined in: [utils/TediousUtils.ts:368](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/utils/TediousUtils.ts#L368)
+Defined in: [utils/TediousUtils.ts:368](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L368)
 
 This variant is used to specify only the parameter values.
 
@@ -108,31 +123,13 @@ The data types are derived from the values (see [deriveParamDataTypeFromValue](.
 
 ***
 
-### rowType?
-
-```ts
-rowType?: RT;
-```
-
-Defined in: [ConnectionPlus.ts:42](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L42)
-
-The format of the returned rows.
-
-#### Default Value
-
-```ts
-"ObjectRow"
-```
-
-***
-
 ### timeoutMs?
 
 ```ts
 timeoutMs?: number;
 ```
 
-Defined in: [ConnectionPlus.ts:25](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPlus.ts#L25)
+Defined in: [Connection.ts:26](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/Connection.ts#L26)
 
 The number of milliseconds before the request is considered failed, or 0 for no timeout.
 When no timeout is set, the `options.requestTimeout` of the `Connection` is used.

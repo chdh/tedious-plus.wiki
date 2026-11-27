@@ -6,13 +6,13 @@
 
 ```ts
 function execSqlIterator(
-   connection, 
+   tediousConnection, 
    request, 
    options?
 ): AsyncRowIterator<"ObjectRow">;
 ```
 
-Defined in: [ConnectionPromises.ts:271](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPromises.ts#L271)
+Defined in: [ConnectionPromises.ts:271](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/ConnectionPromises.ts#L271)
 
 Executes an SQL query and returns an `AsyncRowIterator` to process the result set.
 
@@ -32,7 +32,7 @@ for await (const row of iterator) {
 
 ### Parameters
 
-#### connection
+#### tediousConnection
 
 `Connection`
 
@@ -61,13 +61,13 @@ An iterator for the result rows. When the request fails, the error is thrown wit
 
 ```ts
 function execSqlIterator<RT>(
-   connection, 
+   tediousConnection, 
    request, 
    options
 ): AsyncRowIterator<RT>;
 ```
 
-Defined in: [ConnectionPromises.ts:272](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/ConnectionPromises.ts#L272)
+Defined in: [ConnectionPromises.ts:272](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/ConnectionPromises.ts#L272)
 
 Executes an SQL query and returns an `AsyncRowIterator` to process the result set.
 
@@ -93,7 +93,7 @@ for await (const row of iterator) {
 
 ### Parameters
 
-#### connection
+#### tediousConnection
 
 `Connection`
 

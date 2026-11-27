@@ -2,7 +2,7 @@
 
 # Class: AsyncRowIterator\<RT\>
 
-Defined in: [AsyncRowIterator.ts:76](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/AsyncRowIterator.ts#L76)
+Defined in: [AsyncRowIterator.ts:76](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/AsyncRowIterator.ts#L76)
 
 An async iterator for the result rows of a Tedious `Request`.
 
@@ -61,7 +61,7 @@ must not be set. Otherwise the iteration fails with an error.
 new AsyncRowIterator<RT>(request, options?): AsyncRowIterator<RT>;
 ```
 
-Defined in: [AsyncRowIterator.ts:91](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/AsyncRowIterator.ts#L91)
+Defined in: [AsyncRowIterator.ts:91](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/AsyncRowIterator.ts#L91)
 
 Creates a row iterator for a Tedious request.
 
@@ -93,7 +93,7 @@ Optional settings for the iterator, e.g. the row type.
 get fifoRowCount(): number;
 ```
 
-Defined in: [AsyncRowIterator.ts:109](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/AsyncRowIterator.ts#L109)
+Defined in: [AsyncRowIterator.ts:109](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/AsyncRowIterator.ts#L109)
 
 Returns the number of rows that have been received from the server, but not yet delivered by the
 iterator. These rows are stored in the internal FIFO row buffer.
@@ -112,7 +112,7 @@ iterator. These rows are stored in the internal FIFO row buffer.
 get metadata(): Tedious_ArrayRowMetadata;
 ```
 
-Defined in: [AsyncRowIterator.ts:120](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/AsyncRowIterator.ts#L120)
+Defined in: [AsyncRowIterator.ts:120](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/AsyncRowIterator.ts#L120)
 
 Returns the row metadata of the first result set.
 
@@ -137,7 +137,7 @@ Error
 get objectRowMetadata(): ObjectRowMetadata;
 ```
 
-Defined in: [AsyncRowIterator.ts:131](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/AsyncRowIterator.ts#L131)
+Defined in: [AsyncRowIterator.ts:131](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/AsyncRowIterator.ts#L131)
 
 Returns the row metadata of the first result set as an object with one property per column.
 
@@ -160,7 +160,7 @@ Error
 get rowCount(): number;
 ```
 
-Defined in: [AsyncRowIterator.ts:102](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/AsyncRowIterator.ts#L102)
+Defined in: [AsyncRowIterator.ts:102](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/AsyncRowIterator.ts#L102)
 
 Returns the number of rows that have been delivered by the iterator so far.
 
@@ -176,7 +176,7 @@ Returns the number of rows that have been delivered by the iterator so far.
 [asyncDispose](): Promise<void>;
 ```
 
-Defined in: [AsyncRowIterator.ts:169](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/AsyncRowIterator.ts#L169)
+Defined in: [AsyncRowIterator.ts:169](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/AsyncRowIterator.ts#L169)
 
 Terminates the iteration. This method is called implicitly at the end of the scope of an
 `await using` declaration.
@@ -208,7 +208,7 @@ const metadata = await iterator.getMetadata();
 [asyncIterator](): AsyncIterator<Row<RT>>;
 ```
 
-Defined in: [AsyncRowIterator.ts:151](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/AsyncRowIterator.ts#L151)
+Defined in: [AsyncRowIterator.ts:151](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/AsyncRowIterator.ts#L151)
 
 Returns the `AsyncIterator` for the rows. This method is called implicitly by a `for await` loop.
 
@@ -230,7 +230,7 @@ The same iterator object is returned on each call.
 getMetadata(): Promise<Tedious_ArrayRowMetadata>;
 ```
 
-Defined in: [AsyncRowIterator.ts:143](https://github.com/chdh/tedious-plus/blob/ecbfca3485098133d48c01933d8cb787e7493146/src/AsyncRowIterator.ts#L143)
+Defined in: [AsyncRowIterator.ts:143](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/AsyncRowIterator.ts#L143)
 
 Returns a promise for the row metadata of the first result set.
 
