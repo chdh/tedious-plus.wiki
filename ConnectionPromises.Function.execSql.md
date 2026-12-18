@@ -8,7 +8,7 @@
 function execSql(tediousConnection, request): Promise<RequestResult<"ObjectRow">>;
 ```
 
-Defined in: [ConnectionPromises.ts:236](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/ConnectionPromises.ts#L236)
+Defined in: [ConnectionPromises.ts:238](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/ConnectionPromises.ts#L238)
 
 Executes an SQL query and returns the result.
 
@@ -53,7 +53,7 @@ function execSql<RT>(
 ): Promise<RequestResult<RT>>;
 ```
 
-Defined in: [ConnectionPromises.ts:237](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/ConnectionPromises.ts#L237)
+Defined in: [ConnectionPromises.ts:239](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/ConnectionPromises.ts#L239)
 
 Executes an SQL query and returns the result.
 

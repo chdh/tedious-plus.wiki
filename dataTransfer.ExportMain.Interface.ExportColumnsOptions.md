@@ -2,7 +2,7 @@
 
 # Interface: ExportColumnsOptions
 
-Defined in: [dataTransfer/ExportMain.ts:18](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L18)
+Defined in: [dataTransfer/ExportMain.ts:17](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L17)
 
 Options for the selection and the order of the exported columns.
 
@@ -14,7 +14,7 @@ Options for the selection and the order of the exported columns.
 omitRowversion?: boolean;
 ```
 
-Defined in: [dataTransfer/ExportMain.ts:32](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L32)
+Defined in: [dataTransfer/ExportMain.ts:31](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L31)
 
 `true` to omit columns with the data type `rowversion`.
 
@@ -32,9 +32,9 @@ false
 orderByName?: boolean;
 ```
 
-Defined in: [dataTransfer/ExportMain.ts:25](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L25)
+Defined in: [dataTransfer/ExportMain.ts:24](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L24)
 
-`true` to order the columns by name (case-insensitive), `false` to keep the order of the result set.
+`true` to order the columns by name (case-insensitive and accent-insensitive), `false` to keep the order of the result set.
 
 #### Default Value
 

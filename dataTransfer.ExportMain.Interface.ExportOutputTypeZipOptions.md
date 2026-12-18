@@ -2,11 +2,9 @@
 
 # Interface: ExportOutputTypeZipOptions
 
-Defined in: [dataTransfer/ExportMain.ts:98](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L98)
+Defined in: [dataTransfer/ExportMain.ts:96](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L96)
 
 Options for exporting into an entry (subfile) of a ZIP archive.
-
-This uses the experimental ZIP API of Node.js.
 
 ## Properties
 
@@ -16,7 +14,7 @@ This uses the experimental ZIP API of Node.js.
 entryName: string;
 ```
 
-Defined in: [dataTransfer/ExportMain.ts:113](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L113)
+Defined in: [dataTransfer/ExportMain.ts:111](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L111)
 
 The name of the entry within the ZIP archive.
 
@@ -28,7 +26,7 @@ The name of the entry within the ZIP archive.
 ifExists?: "replaceArchive" | "addEntry";
 ```
 
-Defined in: [dataTransfer/ExportMain.ts:126](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L126)
+Defined in: [dataTransfer/ExportMain.ts:124](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L124)
 
 What to do when the ZIP archive already exists.
 
@@ -52,7 +50,7 @@ In both cases, the ZIP archive is created if it does not exist.
 type: "zip";
 ```
 
-Defined in: [dataTransfer/ExportMain.ts:103](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L103)
+Defined in: [dataTransfer/ExportMain.ts:101](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L101)
 
 The output type.
 
@@ -64,6 +62,6 @@ The output type.
 zipPath: string;
 ```
 
-Defined in: [dataTransfer/ExportMain.ts:108](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L108)
+Defined in: [dataTransfer/ExportMain.ts:106](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L106)
 
 The path of the ZIP archive.

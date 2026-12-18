@@ -10,7 +10,7 @@ function exportRows(
 ): Promise<number>;
 ```
 
-Defined in: [dataTransfer/ExportMain.ts:242](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L242)
+Defined in: [dataTransfer/ExportMain.ts:216](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L216)
 
 Exports rows of tabular data, e.g. the result rows of a query, into a file.
 
@@ -35,7 +35,7 @@ The metadata of the columns.
 
 [`ExportOptions`](../wiki/dataTransfer.ExportMain.Interface.ExportOptions)
 
-The output file and optional settings for the columns and the format.
+The output file or ZIP archive entry, and optional settings for the columns and the format.
 
 ## Returns
 

@@ -2,9 +2,10 @@
 
 # Interface: ExportFormatTypeJsonlOptions
 
-Defined in: [dataTransfer/ExportMain.ts:54](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L54)
+Defined in: [dataTransfer/ExportMain.ts:54](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L54)
 
 Options for the JSON Lines format (JSONL), with one JSON value per line.
+The output is encoded as UTF-8, with `\n` as the line terminator.
 
 The column values are converted as follows:
 
@@ -31,7 +32,7 @@ numbers by Tedious and may therefore lose precision.
 rowShape?: "object" | "array";
 ```
 
-Defined in: [dataTransfer/ExportMain.ts:71](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L71)
+Defined in: [dataTransfer/ExportMain.ts:71](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L71)
 
 The shape of the rows.
 
@@ -54,6 +55,6 @@ The shape of the rows.
 type: "jsonl";
 ```
 
-Defined in: [dataTransfer/ExportMain.ts:59](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/dataTransfer/ExportMain.ts#L59)
+Defined in: [dataTransfer/ExportMain.ts:59](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/dataTransfer/ExportMain.ts#L59)
 
 The format type.

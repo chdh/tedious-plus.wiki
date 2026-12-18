@@ -12,7 +12,7 @@ function execSqlIterator(
 ): AsyncRowIterator<"ObjectRow">;
 ```
 
-Defined in: [ConnectionPromises.ts:271](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/ConnectionPromises.ts#L271)
+Defined in: [ConnectionPromises.ts:273](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/ConnectionPromises.ts#L273)
 
 Executes an SQL query and returns an `AsyncRowIterator` to process the result set.
 
@@ -67,7 +67,7 @@ function execSqlIterator<RT>(
 ): AsyncRowIterator<RT>;
 ```
 
-Defined in: [ConnectionPromises.ts:272](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/ConnectionPromises.ts#L272)
+Defined in: [ConnectionPromises.ts:274](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/ConnectionPromises.ts#L274)
 
 Executes an SQL query and returns an `AsyncRowIterator` to process the result set.
 

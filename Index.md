@@ -36,6 +36,18 @@ Re-exports [BasicRequestOptions](../wiki/Connection.Interface.BasicRequestOption
 
 ***
 
+### BulkLoadColumnDef
+
+Re-exports [BulkLoadColumnDef](../wiki/utils.TediousUtils.Interface.BulkLoadColumnDef)
+
+***
+
+### BulkLoadOptions
+
+Re-exports [BulkLoadOptions](../wiki/Connection.TypeAlias.BulkLoadOptions)
+
+***
+
 ### CatalogConnExt
 
 Re-exports [CatalogConnExt](../wiki/connExt.Catalog.Class.CatalogConnExt)
@@ -117,6 +129,48 @@ Re-exports [ExportQueryOptions](../wiki/connExt.DataTransfer.TypeAlias.ExportQue
 ### ExportTableOptions
 
 Re-exports [ExportTableOptions](../wiki/connExt.DataTransfer.TypeAlias.ExportTableOptions)
+
+***
+
+### ImportBulkLoadOptions
+
+Re-exports [ImportBulkLoadOptions](../wiki/dataTransfer.ImportMain.Interface.ImportBulkLoadOptions)
+
+***
+
+### ImportFormatOptions
+
+Re-exports [ImportFormatOptions](../wiki/dataTransfer.ImportMain.TypeAlias.ImportFormatOptions)
+
+***
+
+### ImportFormatTypeJsonlOptions
+
+Re-exports [ImportFormatTypeJsonlOptions](../wiki/dataTransfer.ImportMain.Interface.ImportFormatTypeJsonlOptions)
+
+***
+
+### ImportInputOptions
+
+Re-exports [ImportInputOptions](../wiki/dataTransfer.ImportMain.TypeAlias.ImportInputOptions)
+
+***
+
+### ImportInputTypeFileOptions
+
+Re-exports [ImportInputTypeFileOptions](../wiki/dataTransfer.ImportMain.Interface.ImportInputTypeFileOptions)
+
+***
+
+### ImportInputTypeZipOptions
+
+Re-exports [ImportInputTypeZipOptions](../wiki/dataTransfer.ImportMain.Interface.ImportInputTypeZipOptions)
+
+***
+
+### ImportTableOptions
+
+Re-exports [ImportTableOptions](../wiki/dataTransfer.ImportMain.Interface.ImportTableOptions)
 
 ***
 
@@ -231,6 +285,24 @@ Re-exports [SqlParamDefVariants](../wiki/utils.TediousUtils.Interface.SqlParamDe
 ### SqlParamValueAndDataType
 
 Re-exports [SqlParamValueAndDataType](../wiki/utils.TediousUtils.Interface.SqlParamValueAndDataType)
+
+***
+
+### SqlScriptConnExt
+
+Re-exports [SqlScriptConnExt](../wiki/connExt.SqlScript.Class.SqlScriptConnExt)
+
+***
+
+### SqlScriptFileOptions
+
+Re-exports [SqlScriptFileOptions](../wiki/connExt.SqlScript.Interface.SqlScriptFileOptions)
+
+***
+
+### SqlScriptOptions
+
+Re-exports [SqlScriptOptions](../wiki/connExt.SqlScript.Interface.SqlScriptOptions)
 
 ***
 

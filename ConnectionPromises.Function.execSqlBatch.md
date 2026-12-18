@@ -6,7 +6,7 @@
 function execSqlBatch(tediousConnection, request): Promise<number>;
 ```
 
-Defined in: [ConnectionPromises.ts:297](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/ConnectionPromises.ts#L297)
+Defined in: [ConnectionPromises.ts:301](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/ConnectionPromises.ts#L301)
 
 Executes an SQL batch block.
 
@@ -17,6 +17,8 @@ The SQL code runs within the scope of the session.
 Changed settings and local temporary tables (`#tmp`) persist in the session across batches.
 
 SQL parameters are not supported with `execSqlBatch()`.
+
+Rows of result sets are discarded as they arrive.
 
 ## Parameters
 

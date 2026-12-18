@@ -22,5 +22,6 @@ This module provides an enhanced `Connection` for communicating with the databas
 
 | Type Alias | Description |
 | ------ | ------ |
+| [BulkLoadOptions](../wiki/Connection.TypeAlias.BulkLoadOptions) | Options for [Connection.bulkLoad](../wiki/Connection.Class.Connection#bulkload). |
 | [CommonRequestOptions](../wiki/Connection.TypeAlias.CommonRequestOptions) | Options for the request methods of [Connection](../wiki/Connection.Class.Connection), including the SQL parameters. |
 | [QueryIteratorOptions](../wiki/Connection.TypeAlias.QueryIteratorOptions) | Options for [Connection.queryIterator](../wiki/Connection.Class.Connection#queryiterator). |

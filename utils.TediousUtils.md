@@ -2,12 +2,13 @@
 
 # utils/TediousUtils
 
-Types and utility functions for result set rows, metadata, value data types and SQL parameters.
+Types and utility functions for result set rows, metadata, value data types, SQL parameters and bulk load.
 
 ## Interfaces
 
 | Interface | Description |
 | ------ | ------ |
+| [BulkLoadColumnDef](../wiki/utils.TediousUtils.Interface.BulkLoadColumnDef) | The definition of a column for a bulk load. |
 | [JsValueDataTypes](../wiki/utils.TediousUtils.Interface.JsValueDataTypes) | Maps the data type names (see [JsValueDataType](../wiki/utils.TediousUtils.TypeAlias.JsValueDataType)) to the corresponding TypeScript types. |
 | [RequestResult](../wiki/utils.TediousUtils.Interface.RequestResult) | The result from executing an SQL request. |
 | [RowTypes](../wiki/utils.TediousUtils.Interface.RowTypes) | Maps the row type names (see [RowType](../wiki/utils.TediousUtils.TypeAlias.RowType)) to the corresponding row types. |

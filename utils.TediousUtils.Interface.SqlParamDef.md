@@ -2,7 +2,7 @@
 
 # Interface: SqlParamDef
 
-Defined in: [utils/TediousUtils.ts:334](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L334)
+Defined in: [utils/TediousUtils.ts:334](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/utils/TediousUtils.ts#L334)
 
 A complete SQL parameter definition, with name, value and data type.
 
@@ -18,7 +18,7 @@ A complete SQL parameter definition, with name, value and data type.
 length?: number;
 ```
 
-Defined in: [utils/TediousUtils.ts:309](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L309)
+Defined in: [utils/TediousUtils.ts:309](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/utils/TediousUtils.ts#L309)
 
 The length, for string and binary data types (e.g. `NVarChar`, `VarBinary`).
 
@@ -34,7 +34,7 @@ The length, for string and binary data types (e.g. `NVarChar`, `VarBinary`).
 name: string;
 ```
 
-Defined in: [utils/TediousUtils.ts:339](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L339)
+Defined in: [utils/TediousUtils.ts:339](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/utils/TediousUtils.ts#L339)
 
 The parameter name, without the `@` prefix.
 
@@ -46,7 +46,7 @@ The parameter name, without the `@` prefix.
 precision?: number;
 ```
 
-Defined in: [utils/TediousUtils.ts:314](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L314)
+Defined in: [utils/TediousUtils.ts:314](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/utils/TediousUtils.ts#L314)
 
 The precision, for the data types `Decimal` and `Numeric`.
 
@@ -62,7 +62,7 @@ The precision, for the data types `Decimal` and `Numeric`.
 scale?: number;
 ```
 
-Defined in: [utils/TediousUtils.ts:319](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L319)
+Defined in: [utils/TediousUtils.ts:319](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/utils/TediousUtils.ts#L319)
 
 The scale, for the data types `Decimal`, `Numeric`, `Time`, `DateTime2` and `DateTimeOffset`.
 
@@ -78,7 +78,7 @@ The scale, for the data types `Decimal`, `Numeric`, `Time`, `DateTime2` and `Dat
 type: DataType;
 ```
 
-Defined in: [utils/TediousUtils.ts:304](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L304)
+Defined in: [utils/TediousUtils.ts:304](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/utils/TediousUtils.ts#L304)
 
 The Tedious data type, e.g. `Tedious.TYPES.Int`.
 
@@ -94,7 +94,7 @@ The Tedious data type, e.g. `Tedious.TYPES.Int`.
 value: unknown;
 ```
 
-Defined in: [utils/TediousUtils.ts:329](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L329)
+Defined in: [utils/TediousUtils.ts:329](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/utils/TediousUtils.ts#L329)
 
 The parameter value. `null` or `undefined` is passed as SQL `NULL`.
 

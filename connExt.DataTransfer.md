@@ -2,7 +2,7 @@
 
 # connExt/DataTransfer
 
-Data transfer functions, e.g. for exporting query results and tables.
+Data transfer functions, e.g. for exporting query results and tables, and for importing tables.
 
 ## Classes
 

@@ -2,7 +2,7 @@
 
 # Interface: RequestResult\<RT\>
 
-Defined in: [utils/TediousUtils.ts:15](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L15)
+Defined in: [utils/TediousUtils.ts:15](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/utils/TediousUtils.ts#L15)
 
 The result from executing an SQL request.
 
@@ -20,7 +20,7 @@ The result from executing an SQL request.
 metadata: Tedious_ArrayRowMetadata;
 ```
 
-Defined in: [utils/TediousUtils.ts:31](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L31)
+Defined in: [utils/TediousUtils.ts:31](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/utils/TediousUtils.ts#L31)
 
 Row metadata of the result set.
 
@@ -32,7 +32,7 @@ Row metadata of the result set.
 rowCount: number;
 ```
 
-Defined in: [utils/TediousUtils.ts:20](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L20)
+Defined in: [utils/TediousUtils.ts:20](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/utils/TediousUtils.ts#L20)
 
 The number of rows affected or returned.
 
@@ -44,7 +44,7 @@ The number of rows affected or returned.
 rows: Row<RT>[];
 ```
 
-Defined in: [utils/TediousUtils.ts:26](https://github.com/chdh/tedious-plus/blob/dbc678de4c52c9f624134e03f375ea40fcd1c964/src/utils/TediousUtils.ts#L26)
+Defined in: [utils/TediousUtils.ts:26](https://github.com/chdh/tedious-plus/blob/7d42db989cec2b6571de7a44029a93b67ce6f6b5/src/utils/TediousUtils.ts#L26)
 
 The rows returned by the query.
 Only the first result set is processed. Extra result sets are ignored.
